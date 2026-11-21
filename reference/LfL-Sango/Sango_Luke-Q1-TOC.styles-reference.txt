@@ -17,3 +17,4 @@ M.T._20_Front_20_matter_20_subtitle \imt2
 M.T._20_Front_20_matter_20_Title    \imt1
 Table_20_of_20_Contents_20_-_20_Table_20_heading    \im
 M.T._20_Table_20_of_20_Contents \im
+Table_20_of_20_Lessons_20_-_20_Numbers	\im
